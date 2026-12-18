@@ -103,10 +103,10 @@ window.WEARABLE_ART=[
     ],
     "img": [
       "images/migrated/8113c9_fb5a5219ba3f45edba515ee7f17b03af~mv2.jpg",
-      "https://static.wixstatic.com/media/8113c9_9ed06ecf39844d7ab81323cb5bba7450~mv2.jpg",
-      "https://static.wixstatic.com/media/8113c9_5ef995ae1f394e808222bf43b5fd2e9f~mv2.jpg",
+      "images/migrated/8113c9_9ed06ecf39844d7ab81323cb5bba7450~mv2.jpg",
+      "images/migrated/8113c9_5ef995ae1f394e808222bf43b5fd2e9f~mv2.jpg",
       "images/migrated/8113c9_bee62bf0c0984c1a8b79adf42b01e9b2~mv2.jpg",
-      "https://static.wixstatic.com/media/8113c9_3890814fff9941098d7cdab107cc3a3c~mv2.jpg",
+      "images/migrated/8113c9_3890814fff9941098d7cdab107cc3a3c~mv2.jpg",
       "images/migrated/8113c9_8a39bde6352c4f5e901383381de44af8~mv2.png"
     ]
   },
@@ -123,12 +123,12 @@ window.WEARABLE_ART=[
     ],
     "img": [
       "images/migrated/8113c9_24507a96bb43479384d6025f49cbfdb3~mv2.jpg",
-      "https://static.wixstatic.com/media/8113c9_72929c30abe84072827213d64ee8597d~mv2.jpg",
-      "https://static.wixstatic.com/media/8113c9_44c7a366205f40a9a283282b3e2e4a0b~mv2.jpg",
-      "https://static.wixstatic.com/media/8113c9_09c1948244fd434d95db00a95e6ac630~mv2.jpg",
-      "https://static.wixstatic.com/media/8113c9_fbd5bd99306d4663adf9b71fa2cd182d~mv2.jpg",
-      "https://static.wixstatic.com/media/8113c9_d4ca16d565be4a99b0e09c105a0ad0de~mv2.jpg",
-      "https://static.wixstatic.com/media/8113c9_f0de4d10721e46b998ac4dd60a7a1db6~mv2.jpg"
+      "images/migrated/8113c9_72929c30abe84072827213d64ee8597d~mv2.jpg",
+      "images/migrated/8113c9_44c7a366205f40a9a283282b3e2e4a0b~mv2.jpg",
+      "images/migrated/8113c9_09c1948244fd434d95db00a95e6ac630~mv2.jpg",
+      "images/migrated/8113c9_fbd5bd99306d4663adf9b71fa2cd182d~mv2.jpg",
+      "images/migrated/8113c9_d4ca16d565be4a99b0e09c105a0ad0de~mv2.jpg",
+      "images/migrated/8113c9_f0de4d10721e46b998ac4dd60a7a1db6~mv2.jpg"
     ]
   },
   {
@@ -146,7 +146,7 @@ window.WEARABLE_ART=[
     ],
     "img": [
       "images/migrated/8113c9_ab4cddd51d52468595ca49fe1da915ff~mv2.jpg",
-      "https://static.wixstatic.com/media/8113c9_8a82ec64dc5149609050109ddf4d35e4~mv2.jpg"
+      "images/migrated/8113c9_8a82ec64dc5149609050109ddf4d35e4~mv2.jpg"
     ]
   },
   {
@@ -162,12 +162,12 @@ window.WEARABLE_ART=[
     ],
     "img": [
       "images/migrated/8113c9_b28e8ae043bd4c6290d294b2b8457baa~mv2.jpg",
-      "https://static.wixstatic.com/media/8113c9_9f56bddff6404388be649b02b33969d2~mv2.jpg",
-      "https://static.wixstatic.com/media/8113c9_3120d5ef6b65415cac19eca657c0bc87~mv2.jpg",
-      "https://static.wixstatic.com/media/8113c9_85a07576bf3249dab2e687c57063db4a~mv2.jpg",
-      "https://static.wixstatic.com/media/8113c9_a95c03569b104c41a30a9123d0df0cd7~mv2.jpg",
-      "https://static.wixstatic.com/media/8113c9_f3cb5b6dccb0406197a3d76abf906459~mv2.jpg",
-      "https://static.wixstatic.com/media/8113c9_1ba1d30939c641c599e96caa91846789~mv2.jpg"
+      "images/migrated/8113c9_9f56bddff6404388be649b02b33969d2~mv2.jpg",
+      "images/migrated/8113c9_3120d5ef6b65415cac19eca657c0bc87~mv2.jpg",
+      "images/migrated/8113c9_85a07576bf3249dab2e687c57063db4a~mv2.jpg",
+      "images/migrated/8113c9_a95c03569b104c41a30a9123d0df0cd7~mv2.jpg",
+      "images/migrated/8113c9_f3cb5b6dccb0406197a3d76abf906459~mv2.jpg",
+      "images/migrated/8113c9_1ba1d30939c641c599e96caa91846789~mv2.jpg"
     ]
   },
   {
@@ -183,11 +183,11 @@ window.WEARABLE_ART=[
     ],
     "img": [
       "images/migrated/8113c9_161db685a8e040878948d76dc3ff46ce~mv2.jpg",
-      "https://static.wixstatic.com/media/8113c9_5376de9cfe75487194c67fff74cf83cc~mv2.jpg",
-      "https://static.wixstatic.com/media/8113c9_a0a152c6d6df481497bc064e735a2775~mv2.jpg",
-      "https://static.wixstatic.com/media/8113c9_b4c502a4b646456091359c9d2532a8b0~mv2.jpg",
-      "https://static.wixstatic.com/media/8113c9_70b7c00b1023403eaab7d70db7c45c3e~mv2.jpg",
-      "https://static.wixstatic.com/media/8113c9_7f7b831432c9472c96c4154aa0646cc5~mv2.jpg"
+      "images/migrated/8113c9_5376de9cfe75487194c67fff74cf83cc~mv2.jpg",
+      "images/migrated/8113c9_a0a152c6d6df481497bc064e735a2775~mv2.jpg",
+      "images/migrated/8113c9_b4c502a4b646456091359c9d2532a8b0~mv2.jpg",
+      "images/migrated/8113c9_70b7c00b1023403eaab7d70db7c45c3e~mv2.jpg",
+      "images/migrated/8113c9_7f7b831432c9472c96c4154aa0646cc5~mv2.jpg"
     ]
   }
 ];
