@@ -1,4 +1,4 @@
-name: Copy original wearable art videos
+name: Read the original public video gallery catalog
 on:
   workflow_dispatch:
   push:
@@ -7,59 +7,30 @@ on:
 permissions:
   contents: write
 jobs:
-  copy:
+  catalog:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
-      - name: Copy verified public video files and inspect gallery references
+      - name: Read published gallery item metadata
         shell: bash
         run: |
           python3 - <<'PY'
-          import pathlib, urllib.request, urllib.parse, json, hashlib, re, html
-          root=pathlib.Path('videos/migrated')
-          root.mkdir(parents=True,exist_ok=True)
-          items=json.loads("[{\"name\":\"2023-perpetual-distortion\",\"url\":\"https://video.wixstatic.com/video/8113c9_177272db4af24487a2981d2ca3656814/720p/mp4/file.mp4\"},{\"name\":\"2021-the-unwanted-book-dress\",\"url\":\"https://video.wixstatic.com/video/8113c9_22e0112c7c7944a68143f6f821a74d9a/1080p/mp4/file.mp4\"},{\"name\":\"2020-the-covid-dress\",\"url\":\"https://video.wixstatic.com/video/8113c9_a37a1108c1334fab897244b6b57e6788/720p/mp4/file.mp4\"}]")
-          result=[]
-          total=0
-          for item in items:
-              try:
-                  url=item['url']
-                  u=urllib.parse.urlsplit(url)
-                  if u.scheme!='https' or u.netloc!='video.wixstatic.com' or not re.fullmatch(r'/video/[A-Za-z0-9_]+/\d+p/mp4/file\.mp4',u.path):
-                      raise ValueError('Unexpected source')
-                  req=urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0'})
-                  with urllib.request.urlopen(req,timeout=90) as response:
-                      if urllib.parse.urlsplit(response.geturl()).netloc!='video.wixstatic.com': raise ValueError('Unexpected redirect')
-                      if not response.headers.get_content_type().startswith('video/'): raise ValueError('Not video')
-                      data=response.read(90_000_001)
-                  if not 0<len(data)<=90_000_000: raise ValueError('Exceeds safe GitHub file size')
-                  if data[4:8]!=b'ftyp': raise ValueError('Invalid MP4')
-                  if total+len(data)>250_000_000: raise ValueError('Combined video transfer too large')
-                  path=root/(item['name']+'.mp4')
-                  path.write_bytes(data)
-                  total+=len(data)
-                  result.append({**item,'path':str(path),'bytes':len(data),'sha256':hashlib.sha256(data).hexdigest()})
-              except Exception as exc:
-                  result.append({**item,'error':str(exc)})
-          pathlib.Path('migration/story-video-result.json').write_text(json.dumps(result,indent=2))
-          try:
-              req=urllib.request.Request('https://juanitajordan13.wixsite.com/theimaginarium/blank-page-2',headers={'User-Agent':'Mozilla/5.0'})
-              with urllib.request.urlopen(req, timeout=30) as response: source=response.read(15_000_000).decode('utf-8','replace')
-              source=html.unescape(source.replace('\\/','/').replace('\\u002F','/'))
-              terms=['a0a12d18-808e-4bce-bb7d-10d0b1321ade','b30bd799-c8f7-411e-a8bb-f233b3ff2bb2','8113c9_0d4cd1d8ed924d14bcec19d83d09deb4','XewyLoHa7-I','ov-d56eWKmM','"videoUrl"','"videoId"','"videoData"','"mediaType":"video"']
-              excerpts={}
-              for term in terms:
-                  excerpts[term]=[source[max(0,m.start()-200):m.end()+500] for m in list(re.finditer(re.escape(term),source))[-5:]]
-              pathlib.Path('migration/video-gallery-excerpts.json').write_text(json.dumps(excerpts,indent=2))
-          except Exception as exc:
-              pathlib.Path('migration/video-gallery-excerpts.json').write_text(json.dumps({'error':str(exc)}))
+          import pathlib, urllib.request, json, re
+          req=urllib.request.Request('https://juanitajordan13.wixsite.com/theimaginarium/blank-page-2',headers={'User-Agent':'Mozilla/5.0'})
+          with urllib.request.urlopen(req, timeout=30) as response: source=response.read(15_000_000).decode('utf-8','replace')
+          token='"comp-kuec2mpa_galleryData":'
+          start=source.index(token)+len(token)
+          catalog=json.JSONDecoder().raw_decode(source[start:].lstrip())[0]
+          results=[]
+          for item in catalog['items']:
+              m=item.get('metaData',{})
+              results.append({'id':item.get('itemId'),'secure':item.get('isSecure'),'mediaUrl':item.get('mediaUrl'),'type':m.get('type'),'name':m.get('name'),'title':m.get('title'),'duration':m.get('duration'),'isExternal':m.get('isExternal'),'source':m.get('source'),'videoUrl':m.get('videoUrl'),'videoId':m.get('videoId'),'qualities':m.get('qualities'),'posters':m.get('posters'),'width':m.get('width'),'height':m.get('height')})
+          pathlib.Path('migration/video-gallery-catalog.json').write_text(json.dumps(results, indent=2))
+          print('Gallery items:',len(results))
           PY
           git config user.name "github-actions[bot]"
-          git config user.email "41898282+users.noreply.github.com"
-          git add videos/migrated migration/story-video-result.json migration/video-gallery-excerpts.json
-          if ! git diff --cached --quiet; then
-            git commit -m "Store original wearable art video files and inspect gallery"
-            git pull --rebase origin main
-            git push origin HEAD:main
-          fi
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add migration/video-gallery-catalog.json
+          git commit -m "Record public original video gallery catalog"
+          git pull --rebase origin main
+          git push origin HEAD:main
