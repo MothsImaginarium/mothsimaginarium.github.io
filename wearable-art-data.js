@@ -22,7 +22,7 @@ window.WEARABLE_ART=[
       "images/migrated/8113c9_505b7e9d0ade44a9ba63592253f0a13f~mv2.jpg",
       "images/migrated/8113c9_3bcf15799a0a4ad8afbe764b5b4c00df~mv2.jpg"
     ],
-    "video": true
+    "video": "videos/migrated/2023-perpetual-distortion.mp4"
   },
   {
     "slug": "2021-unwanted-book-dress",
@@ -46,7 +46,7 @@ window.WEARABLE_ART=[
       "images/migrated/8113c9_391b1eb23f6643f888d35386a99eb4da~mv2.jpg",
       "images/migrated/8113c9_dbaccd68a36f4c6a9178a99696842fbd~mv2.jpg"
     ],
-    "video": true
+    "video": "videos/migrated/2021-the-unwanted-book-dress.mp4"
   },
   {
     "slug": "ten-years",
@@ -86,7 +86,7 @@ window.WEARABLE_ART=[
       "images/migrated/8113c9_11a245d3dade443d8fc2112b36a8a0ea~mv2.jpg",
       "images/migrated/8113c9_33eee847d22845caa6ca3162a2eec235~mv2.jpg"
     ],
-    "video": true
+    "video": "videos/migrated/2020-the-covid-dress.mp4"
   },
   {
     "slug": "2016-the-reapers",
