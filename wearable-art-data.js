@@ -1,7 +1,6 @@
 window.WEARABLE_ART=[
   {
     "slug": "2023-perpetual-distortion",
-    "old": "https://juanitajordan13.wixsite.com/theimaginarium/post/2023-perpetual-distortion",
     "title": "2023 Perpetual Distortion",
     "p": [
       "After a year of hiatus from The Wearable Arts Show (due to Covid) the Centre for Creative Arts opened their doors to the show for 2023.",
@@ -26,7 +25,6 @@ window.WEARABLE_ART=[
   },
   {
     "slug": "2021-unwanted-book-dress",
-    "old": "https://juanitajordan13.wixsite.com/theimaginarium/post/2021-the-unwanted-book-dress",
     "title": "2021 The Unwanted Book Dress",
     "p": [
       "I was given some books that my mother in law no longer wanted and I didn't have the heart to toss them either. So I decided to create my next art piece with the pages. It took 410 book pages to create The Unwanted Book Dress. The parasol is also handcrafted from book pages as well. The mask is made from clay.",
@@ -50,7 +48,6 @@ window.WEARABLE_ART=[
   },
   {
     "slug": "ten-years",
-    "old": "https://juanitajordan13.wixsite.com/theimaginarium/post/juanita-jordan-on-wearable-art",
     "title": "Juanita Jordan on 10 years of Wearable Art 2011–2021",
     "p": [
       "I think of Wearable Art as a very special way to express yourself through any form of medium that you can find. It can be political, it can be full of emotions, it can be edible, it can be spiritual, it can be darkness, it can be light, it can even be a chaotic mess! It can be anything that you desire. It is your imagination brought to life. I love when a piece can speak clearly through photos and not just the performance, that’s when you know you have truly created something amazing. That catch of the breath from the audience. That connection. The inspiration that you give to others when it fills their heart and mind just as much as it does you. I love the process of creating wearable art, how it evolves and takes shape in to something new each day you work on it.",
@@ -64,7 +61,6 @@ window.WEARABLE_ART=[
   },
   {
     "slug": "2020-covid-dress",
-    "old": "https://juanitajordan13.wixsite.com/theimaginarium/post/2020-the-covid-dress",
     "title": "2020 The Covid Dress",
     "p": [
       "After many years of being away from creating, but still following along with the CFCA's Wearable Arts Shows, I came back on to the Wearable Arts scene right at the same time Covid hit. Unfortunately with the pandemic the show was cancelled for that year but I still continued to create my submission.",
@@ -90,7 +86,6 @@ window.WEARABLE_ART=[
   },
   {
     "slug": "2016-the-reapers",
-    "old": "https://juanitajordan13.wixsite.com/theimaginarium/post/the-reapers",
     "title": "2016 The Reapers",
     "p": [
       "My first Wearable Arts show on my own. My first attempt at creating wearable art for the body.",
@@ -112,7 +107,6 @@ window.WEARABLE_ART=[
   },
   {
     "slug": "2014-in-your-head",
-    "old": "https://juanitajordan13.wixsite.com/theimaginarium/post/2014-in-your-head",
     "title": "2014 In Your Head",
     "p": [
       "My fourth year at the CFCA's Wearable Arts Show.",
@@ -133,7 +127,6 @@ window.WEARABLE_ART=[
   },
   {
     "slug": "2013-the-hunt",
-    "old": "https://juanitajordan13.wixsite.com/theimaginarium/post/diy-painting-accessories",
     "title": "2013 The Hunt",
     "p": [
       "My third year at the CFCA's Wearable Arts Show. Inspired by the Steampunk Culture, Deena and I created a watcher hunting the elusive fairy in an apocalyptic world.",
@@ -151,7 +144,6 @@ window.WEARABLE_ART=[
   },
   {
     "slug": "2012-white-queen",
-    "old": "https://juanitajordan13.wixsite.com/theimaginarium/post/perfect-colors-for-the-summer-season",
     "title": "2012 The White Queen and Her Darklings",
     "p": [
       "The White Queen and her darklings were inspired by the movie called \"The Cell\". Once again I teamed up with Deena Cloutier to bring these creations to life.",
@@ -172,7 +164,6 @@ window.WEARABLE_ART=[
   },
   {
     "slug": "2011-chess-piece-collection",
-    "old": "https://juanitajordan13.wixsite.com/theimaginarium/post/how-to-navigate-the-full-color-palette",
     "title": "2011 The Marie Antionette Chess Piece Collection",
     "p": [
       "This chess piece collection was inspired by the extravagant beauty of the French Queen Marie Antoinette. They brim with a delicate femininity and soft sensuality. A complete twist for a game known for its masculine appearance. This was my very first year being apart of The Centre for Creative Arts Wearable Arts Show. I had no idea what I was doing, I just knew I had to be a part of it in some way. At the time I was very unsure how to make the outfit to go with the masks that I had created so I reached out to Deena Cloutier who had her own corset line.",
