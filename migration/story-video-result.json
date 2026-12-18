@@ -1,0 +1,23 @@
+[
+  {
+    "name": "2023-perpetual-distortion",
+    "url": "https://video.wixstatic.com/video/8113c9_177272db4af24487a2981d2ca3656814/720p/mp4/file.mp4",
+    "path": "videos/migrated/2023-perpetual-distortion.mp4",
+    "bytes": 4158357,
+    "sha256": "7e46c419a76f497a9005a28b266e6d0088e53f64dc85304c802c4b1a5180da4e"
+  },
+  {
+    "name": "2021-the-unwanted-book-dress",
+    "url": "https://video.wixstatic.com/video/8113c9_22e0112c7c7944a68143f6f821a74d9a/1080p/mp4/file.mp4",
+    "path": "videos/migrated/2021-the-unwanted-book-dress.mp4",
+    "bytes": 20525722,
+    "sha256": "505a35439ec4a61157285d380d2910a166e83d7bb78644327c452db796cb9a6b"
+  },
+  {
+    "name": "2020-the-covid-dress",
+    "url": "https://video.wixstatic.com/video/8113c9_a37a1108c1334fab897244b6b57e6788/720p/mp4/file.mp4",
+    "path": "videos/migrated/2020-the-covid-dress.mp4",
+    "bytes": 4889402,
+    "sha256": "3d1be0068f7b9690032ac48888f580df0a0051494c75e3330216e4a60511dcf3"
+  }
+]
