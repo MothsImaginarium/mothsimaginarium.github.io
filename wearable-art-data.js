@@ -14,13 +14,13 @@ window.WEARABLE_ART=[
       "Performance from our photoshoot"
     ],
     "img": [
-      "https://static.wixstatic.com/media/8113c9_b9a9704ef1184f0d83f6e6214013b80b~mv2.jpg",
-      "https://static.wixstatic.com/media/8113c9_4a0058d53fb347ee937e2a2b4c313017~mv2.jpg",
-      "https://static.wixstatic.com/media/8113c9_78c5972d3d1843b08d1b6ba104a99684~mv2.jpg",
-      "https://static.wixstatic.com/media/8113c9_7c74676cb70f4f2eb83dbaffa95f3ffa~mv2.jpg",
-      "https://static.wixstatic.com/media/8113c9_909ac445ed944a72b471141cae9f84b2~mv2.jpg",
-      "https://static.wixstatic.com/media/8113c9_505b7e9d0ade44a9ba63592253f0a13f~mv2.jpg",
-      "https://static.wixstatic.com/media/8113c9_3bcf15799a0a4ad8afbe764b5b4c00df~mv2.jpg"
+      "images/migrated/8113c9_b9a9704ef1184f0d83f6e6214013b80b~mv2.jpg",
+      "images/migrated/8113c9_4a0058d53fb347ee937e2a2b4c313017~mv2.jpg",
+      "images/migrated/8113c9_78c5972d3d1843b08d1b6ba104a99684~mv2.jpg",
+      "images/migrated/8113c9_7c74676cb70f4f2eb83dbaffa95f3ffa~mv2.jpg",
+      "images/migrated/8113c9_909ac445ed944a72b471141cae9f84b2~mv2.jpg",
+      "images/migrated/8113c9_505b7e9d0ade44a9ba63592253f0a13f~mv2.jpg",
+      "images/migrated/8113c9_3bcf15799a0a4ad8afbe764b5b4c00df~mv2.jpg"
     ],
     "video": true
   },
@@ -37,14 +37,14 @@ window.WEARABLE_ART=[
       "Performance & Concept Song: \"Tiptoe through the tulips\" by Tiny Tim"
     ],
     "img": [
-      "https://static.wixstatic.com/media/8113c9_7b2a4162a7c34f108a41f3e98dfcd489~mv2.jpg",
-      "https://static.wixstatic.com/media/8113c9_895dc62cf3134391a509bd5fdb92c069~mv2.jpg",
-      "https://static.wixstatic.com/media/8113c9_61a513e6465744b089968ea5c9283eec~mv2.jpg",
-      "https://static.wixstatic.com/media/8113c9_fb4e1c6720f34675934b6ba60377f04b~mv2.jpg",
-      "https://static.wixstatic.com/media/8113c9_c66093257b9e4d36be98ceb4ae80ab20~mv2.jpg",
-      "https://static.wixstatic.com/media/8113c9_756ebe0a27eb4d499965a39ac9fa69ec~mv2.jpg",
-      "https://static.wixstatic.com/media/8113c9_391b1eb23f6643f888d35386a99eb4da~mv2.jpg",
-      "https://static.wixstatic.com/media/8113c9_dbaccd68a36f4c6a9178a99696842fbd~mv2.jpg"
+      "images/migrated/8113c9_7b2a4162a7c34f108a41f3e98dfcd489~mv2.jpg",
+      "images/migrated/8113c9_895dc62cf3134391a509bd5fdb92c069~mv2.jpg",
+      "images/migrated/8113c9_61a513e6465744b089968ea5c9283eec~mv2.jpg",
+      "images/migrated/8113c9_fb4e1c6720f34675934b6ba60377f04b~mv2.jpg",
+      "images/migrated/8113c9_c66093257b9e4d36be98ceb4ae80ab20~mv2.jpg",
+      "images/migrated/8113c9_756ebe0a27eb4d499965a39ac9fa69ec~mv2.jpg",
+      "images/migrated/8113c9_391b1eb23f6643f888d35386a99eb4da~mv2.jpg",
+      "images/migrated/8113c9_dbaccd68a36f4c6a9178a99696842fbd~mv2.jpg"
     ],
     "video": true
   },
@@ -59,7 +59,7 @@ window.WEARABLE_ART=[
       "The Mask Maker"
     ],
     "img": [
-      "https://static.wixstatic.com/media/8113c9_d1f0de12ee1d49c38c43737f6df53db2~mv2.jpg"
+      "images/migrated/8113c9_d1f0de12ee1d49c38c43737f6df53db2~mv2.jpg"
     ]
   },
   {
@@ -77,14 +77,14 @@ window.WEARABLE_ART=[
       "Concept Song: Sheena is a Punk Rocker by The Ramones"
     ],
     "img": [
-      "https://static.wixstatic.com/media/8113c9_e63eb242cc654ad9bcd7c7e21ff1ebf5~mv2.jpg",
-      "https://static.wixstatic.com/media/8113c9_56dd3d8bde99428490e1e60b0df08f03~mv2.jpg",
-      "https://static.wixstatic.com/media/8113c9_ab23f126dbdd40ed88a4fcde095b6c46~mv2.jpg",
-      "https://static.wixstatic.com/media/8113c9_67682e93df3a4dd5a98ff383f4fdbc08~mv2.jpg",
-      "https://static.wixstatic.com/media/8113c9_3c50de000a9a4a939bb0068d86b4a928~mv2.jpg",
-      "https://static.wixstatic.com/media/8113c9_0bcccc56c83243b1a720ac6a5d37224a~mv2.jpg",
-      "https://static.wixstatic.com/media/8113c9_11a245d3dade443d8fc2112b36a8a0ea~mv2.jpg",
-      "https://static.wixstatic.com/media/8113c9_33eee847d22845caa6ca3162a2eec235~mv2.jpg"
+      "images/migrated/8113c9_e63eb242cc654ad9bcd7c7e21ff1ebf5~mv2.jpg",
+      "images/migrated/8113c9_56dd3d8bde99428490e1e60b0df08f03~mv2.jpg",
+      "images/migrated/8113c9_ab23f126dbdd40ed88a4fcde095b6c46~mv2.jpg",
+      "images/migrated/8113c9_67682e93df3a4dd5a98ff383f4fdbc08~mv2.jpg",
+      "images/migrated/8113c9_3c50de000a9a4a939bb0068d86b4a928~mv2.jpg",
+      "images/migrated/8113c9_0bcccc56c83243b1a720ac6a5d37224a~mv2.jpg",
+      "images/migrated/8113c9_11a245d3dade443d8fc2112b36a8a0ea~mv2.jpg",
+      "images/migrated/8113c9_33eee847d22845caa6ca3162a2eec235~mv2.jpg"
     ],
     "video": true
   },
@@ -102,12 +102,12 @@ window.WEARABLE_ART=[
       "The Spiked Reaper: Lachlan Jordan"
     ],
     "img": [
-      "https://static.wixstatic.com/media/8113c9_fb5a5219ba3f45edba515ee7f17b03af~mv2.jpg",
+      "images/migrated/8113c9_fb5a5219ba3f45edba515ee7f17b03af~mv2.jpg",
       "https://static.wixstatic.com/media/8113c9_9ed06ecf39844d7ab81323cb5bba7450~mv2.jpg",
       "https://static.wixstatic.com/media/8113c9_5ef995ae1f394e808222bf43b5fd2e9f~mv2.jpg",
-      "https://static.wixstatic.com/media/8113c9_bee62bf0c0984c1a8b79adf42b01e9b2~mv2.jpg",
+      "images/migrated/8113c9_bee62bf0c0984c1a8b79adf42b01e9b2~mv2.jpg",
       "https://static.wixstatic.com/media/8113c9_3890814fff9941098d7cdab107cc3a3c~mv2.jpg",
-      "https://static.wixstatic.com/media/8113c9_8a39bde6352c4f5e901383381de44af8~mv2.png"
+      "images/migrated/8113c9_8a39bde6352c4f5e901383381de44af8~mv2.png"
     ]
   },
   {
@@ -122,7 +122,7 @@ window.WEARABLE_ART=[
       "Performance Song: Zombie by The Cranberries"
     ],
     "img": [
-      "https://static.wixstatic.com/media/8113c9_24507a96bb43479384d6025f49cbfdb3~mv2.jpg",
+      "images/migrated/8113c9_24507a96bb43479384d6025f49cbfdb3~mv2.jpg",
       "https://static.wixstatic.com/media/8113c9_72929c30abe84072827213d64ee8597d~mv2.jpg",
       "https://static.wixstatic.com/media/8113c9_44c7a366205f40a9a283282b3e2e4a0b~mv2.jpg",
       "https://static.wixstatic.com/media/8113c9_09c1948244fd434d95db00a95e6ac630~mv2.jpg",
@@ -145,7 +145,7 @@ window.WEARABLE_ART=[
       "The Watcher: Trevor Brockington"
     ],
     "img": [
-      "https://static.wixstatic.com/media/8113c9_ab4cddd51d52468595ca49fe1da915ff~mv2.jpg",
+      "images/migrated/8113c9_ab4cddd51d52468595ca49fe1da915ff~mv2.jpg",
       "https://static.wixstatic.com/media/8113c9_8a82ec64dc5149609050109ddf4d35e4~mv2.jpg"
     ]
   },
@@ -161,7 +161,7 @@ window.WEARABLE_ART=[
       "Darkling: Nicole Duplessie"
     ],
     "img": [
-      "https://static.wixstatic.com/media/8113c9_b28e8ae043bd4c6290d294b2b8457baa~mv2.jpg",
+      "images/migrated/8113c9_b28e8ae043bd4c6290d294b2b8457baa~mv2.jpg",
       "https://static.wixstatic.com/media/8113c9_9f56bddff6404388be649b02b33969d2~mv2.jpg",
       "https://static.wixstatic.com/media/8113c9_3120d5ef6b65415cac19eca657c0bc87~mv2.jpg",
       "https://static.wixstatic.com/media/8113c9_85a07576bf3249dab2e687c57063db4a~mv2.jpg",
@@ -182,7 +182,7 @@ window.WEARABLE_ART=[
       "The Dauphine: Stephie Willier"
     ],
     "img": [
-      "https://static.wixstatic.com/media/8113c9_161db685a8e040878948d76dc3ff46ce~mv2.jpg",
+      "images/migrated/8113c9_161db685a8e040878948d76dc3ff46ce~mv2.jpg",
       "https://static.wixstatic.com/media/8113c9_5376de9cfe75487194c67fff74cf83cc~mv2.jpg",
       "https://static.wixstatic.com/media/8113c9_a0a152c6d6df481497bc064e735a2775~mv2.jpg",
       "https://static.wixstatic.com/media/8113c9_b4c502a4b646456091359c9d2532a8b0~mv2.jpg",
