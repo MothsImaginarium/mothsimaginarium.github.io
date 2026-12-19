@@ -1,0 +1,71 @@
+/* The Imaginarium: colours drawn from the studio, not from the artwork. */
+:root {
+  --bg:#201d22; --nav:#252028; --fg:#f0e6d5;
+  --ivory:#f0e6d5; --gold:#cfb47b; --gold-line:#8f7955;
+  --teal:#174d53; --plum:#432d49; --rose:#dbabb7;
+  --muted:#e0d5c9;
+}
+body {background:var(--bg);color:var(--fg)}
+.topbar {background:#252028;border-bottom:1px solid var(--gold-line);box-shadow:0 4px 18px #120e1540}
+.nav>a,.nav summary {letter-spacing:.015em}
+.nav>a[aria-current="page"],.nav>a:hover,.nav summary:hover {color:var(--gold)}
+.nav>a[aria-current="page"] {box-shadow:inset 0 -2px var(--gold);text-decoration:none}
+.dropdown {border:1px solid var(--gold-line);background:#302832}
+.dropdown a:hover {color:var(--gold)}
+a:focus-visible,summary:focus-visible,button:focus-visible {outline:2px solid var(--gold);outline-offset:4px}
+.footer {border-top:1px solid #a88c5c60;color:var(--muted);padding-top:32px;padding-bottom:25px}
+.footer h2 {color:var(--gold)}
+.footer-email:hover {color:var(--gold)}
+.page-title,.artist-bio h1,.origin-story h2 {color:var(--ivory)}
+.page-title::after {content:"";display:block;width:84px;height:4px;border-top:1px solid var(--gold);border-bottom:1px solid #cfb47b75;margin:21px auto 0}
+.page-link,.contact {border:1px solid var(--gold);color:var(--ivory);background:#312734}
+.page-link:hover,.contact:hover {background:var(--gold);color:#201d22;text-decoration:none}
+.notice,.updates article,.origin-story {border-color:#b69a6055}
+.notice p,.studio-update p,.project-description,.collection-intro,.show-text,.event-card p,.artist-bio p,.origin-story p,.shop-inventory p {color:var(--muted)}
+.studio-back {color:var(--gold)}
+/* Home: theatrical portrait and a warm, jewel-tone backdrop. */
+body.theme-home {background:radial-gradient(ellipse at 79% 32%,#432d49 0%,#302531 38%,transparent 66%),linear-gradient(120deg,#183c40,#201d22 55%)}
+.theme-home .hero {width:min(100%,1420px);padding:clamp(28px,4vw,58px) clamp(20px,4vw,58px) 54px;gap:clamp(30px,5vw,72px)}
+.theme-home .hero-photo {border:1px solid var(--gold);outline:1px solid #ad936960;outline-offset:6px;box-shadow:0 18px 45px #110c1660}
+.theme-home .hero-copy {position:relative;padding:clamp(32px,4vw,64px) 12px;border-block:1px solid #b69a6070}
+.theme-home .hero h1 {font-size:clamp(36px,5vw,76px);line-height:1.20;margin:0 0 36px;text-wrap:balance}
+.theme-home .hero h2 {font-size:clamp(19px,2.35vw,30px);line-height:1.45;color:#e5cfa0}
+.theme-home .hero h1::after {content:"";display:block;width:74px;border-top:1px solid var(--gold);margin:30px auto 0}
+/* Workshop rooms: teal, plum, rose and antique brass. */
+body.theme-studio {background:radial-gradient(ellipse at 50% 6%,#20565a,transparent 62%),linear-gradient(155deg,#173b40,#201d22 85%)}
+.theme-studio .medium-card {border:1px solid #b69a6085;background:#243e41;box-shadow:0 7px 18px #11101830}
+.theme-studio .medium-card:nth-child(3n+2) {background:#432d49}
+.theme-studio .medium-card:nth-child(3n) {background:#4c343b}
+.theme-studio .medium-card h2 {color:var(--ivory);border-top:1px solid #b69a6070}
+.theme-studio .medium-card:hover,.collection-card:hover {border-color:var(--gold);box-shadow:0 8px 24px #110e1760}
+.theme-studio .project-gallery figure {background:#24363a;border:1px solid #b69a6060;padding:5px}
+/* Shop: intimate curiosity cabinet. */
+body.theme-shop {background:radial-gradient(ellipse at 50% 10%,#49333e,transparent 70%),#2b2428}
+.shop-filters {border-color:#b69a6060}
+.shop-filters a {border-color:#a58b65;background:#362c38;color:var(--ivory)}
+.shop-filters a:hover,.shop-filters a[aria-current="page"] {background:var(--gold);color:#201d22}
+.shop-inventory {background:#30282f;border:1px solid #b69a6055;margin-top:26px;padding-inline:20px}
+.creation {background:#3a3038;border-color:#b69a6070}
+.creation .price {color:var(--gold)}
+/* The artist: a warmer room for the portrait and story. */
+body.theme-artist {background:radial-gradient(ellipse at 20% 12%,#493439,transparent 70%),#29242a}
+.artist-intro img,.origin-story img {border:1px solid var(--gold-line);outline:1px solid #b69a6050;outline-offset:5px}
+.artist-bio h1,.origin-story h2 {color:#ecd4aa}
+.artist-bio p:last-child {color:var(--gold)}
+/* Exhibition rooms keep a quiet, dark wall behind the work. */
+body.theme-gallery {background:radial-gradient(ellipse at 50% 0,#302832,transparent 58%),#201d22}
+.collection-card,.event-card,.video-card {background:#302832;border-color:#b69a6075}
+.collection-card h2,.video-card h3 {color:var(--ivory)}
+.collection-photos button,.show-gallery button {background:#29252c}
+.show-card {background:#eee1cd;color:#2c242a;border:1px solid #b69a60}
+.show-copy h2 {color:#523849}
+.video-intro .page-link {background:#c9ac74;color:#221d25;border-color:#e1c898}
+.video-intro .page-link:hover,.video-intro .page-link:focus-visible {background:#432d49;color:var(--ivory)}
+@media(max-width:700px) {
+  .theme-home .hero {padding:32px 24px 40px;gap:36px}
+  .theme-home .hero-copy {width:100%;padding:30px 6px}
+  .theme-home .hero h1 {font-size:clamp(36px,9vw,58px);margin-bottom:23px}
+  .theme-home .hero h2 {font-size:clamp(20px,5vw,26px);margin-bottom:0}
+  .theme-home .hero h1::after {margin-top:20px}
+  .nav>a[aria-current="page"] {box-shadow:none;text-decoration:underline;text-underline-offset:5px}
+}
