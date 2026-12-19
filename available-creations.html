@@ -24,7 +24,7 @@ if(item.photo){const img=document.createElement('img');img.src=item.photo;img.al
 const title=document.createElement('h3');title.textContent=item.title;article.append(title);
 const row=(value,cls)=>{if(!value)return;const p=document.createElement('p');p.textContent=value;if(cls)p.className=cls;article.append(p)};
 row(item.materials?'Materials: '+item.materials:'');row(item.dimensions?'Dimensions: '+item.dimensions:'');row(item.price,'price');row(item.shipping);
-if(item.sold){row('Sold','sold')}else if(item.purchaseUrl){const link=document.createElement('a');link.className='page-link';link.textContent='Purchase on Payhip';link.href=item.purchaseUrl;article.append(link)}else if(item.inquiry){const link=document.createElement('a');link.className='page-link';link.textContent='Inquire';link.href='mailto:mothstone05@gmail.com?subject='+encodeURIComponent('Available creation: '+item.title);article.append(link)}
+if(item.sold){row('Sold','sold')}else if(item.purchaseUrl){const link=document.createElement('a');link.className='page-link';link.textContent='Purchase';link.href=item.purchaseUrl;article.append(link)}else if(item.inquiry){const link=document.createElement('a');link.className='page-link';link.textContent='Inquire';link.href='mailto:mothstone05@gmail.com?subject='+encodeURIComponent('Available creation: '+item.title);article.append(link)}
 grid.append(article);
 }}
 </script>
