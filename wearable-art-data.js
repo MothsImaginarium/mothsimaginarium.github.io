@@ -17,6 +17,7 @@ window.WEARABLE_ART=[
       "images/migrated/8113c9_4a0058d53fb347ee937e2a2b4c313017~mv2.jpg",
       "images/migrated/8113c9_78c5972d3d1843b08d1b6ba104a99684~mv2.jpg",
       "images/migrated/8113c9_7c74676cb70f4f2eb83dbaffa95f3ffa~mv2.jpg",
+      "images/migrated/20231009_164510.jpg",
       "images/migrated/8113c9_909ac445ed944a72b471141cae9f84b2~mv2.jpg",
       "images/migrated/8113c9_505b7e9d0ade44a9ba63592253f0a13f~mv2.jpg",
       "images/migrated/8113c9_3bcf15799a0a4ad8afbe764b5b4c00df~mv2.jpg"
